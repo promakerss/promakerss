@@ -1,83 +1,196 @@
 # 👋 Hi, I'm Zaryab Khan!
 
-### Top-Rated Freelancer | Full-Stack Developer | Web Development & Automation Specialist
+### 🚀 Top-Rated Freelancer | Full-Stack Developer | Software Engineering Enthusiast
 
-I'm a passionate web developer and top-rated freelancer specializing in building modern, responsive, and high-performing websites for businesses, startups, and individuals.
+I'm a passionate Full-Stack Developer and Top-Rated Freelancer specializing in building modern, responsive, and high-performance websites and web applications.
 
-I help clients turn their ideas into professional digital experiences through custom website development, eCommerce solutions, and tailored web applications. From designing business websites to developing fully customized platforms, I focus on clean code, modern design, performance, and user experience.
+I help businesses, startups, and individuals transform their ideas into powerful digital solutions. From professional business websites and eCommerce platforms to custom-coded applications and automation systems, I focus on delivering quality, performance, scalability, and exceptional user experiences.
+
+I enjoy exploring new technologies, solving complex problems, and building solutions using modern software engineering principles.
 
 ---
 
 ### 💻 When I Code, I Rely On
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+
+
+
+
+
+
+
+
+
+\
+
+
+### 🎨 Frontend Development
+
+
+
+
+
+
+
+\
+
+
+### ⚙️ Backend Development & Frameworks
+
+
+
+
+\
+
+
+### 🗄️ Databases & Data Management
+
+
+
+
+\
+
+
+### 🛍️ CMS & eCommerce Development
+
+
+
+
+\
+
+
+### ☁️ DevOps, Cloud & Development Tools
+
+
+
+
+
+
+
+\
+
+
+### 🤖 AI, Automation & Integrations
+
+\
+
+
+AI Integrations • Workflow Automation • REST APIs • Webhooks • Custom Plugins • Third-Party Integrations
 
 ---
 
-### 🚀 My Development Services
+### 🚀 My Professional Services
 
-I provide complete website development and customization services, helping businesses establish a strong online presence.
+I provide modern web development and digital solutions tailored to business requirements.
 
-- **WordPress Development:** Custom WordPress websites, business websites, landing pages, theme customization, plugin development, and WooCommerce stores.
+**🌐 WordPress Website Development**
 
-- **Wix Website Development:** Professional Wix websites, responsive layouts, website redesigns, custom sections, and business website customization.
+- Custom WordPress websites and business websites
+- Custom themes, plugins, and functionality
+- WooCommerce and eCommerce development
+- Website redesign, optimization, and maintenance
 
-- **Shopify Development:** eCommerce stores, Shopify theme customization, product pages, store design, and conversion-focused shopping experiences.
+**🎨 Wix Website Development**
 
-- **Custom-Coded Websites:** Modern, scalable, and responsive websites built using React, Next.js, JavaScript, PHP, and other web technologies.
+- Professional Wix business websites
+- Custom layouts and responsive designs
+- Wix website customization and redesign
+- Portfolio, landing page, and service websites
 
-- **Website Design & Redesign:** Modern UI/UX, responsive layouts, website improvements, speed optimization, and user-friendly interfaces.
+**🛒 Shopify Store Development**
 
-- **Automation & Integrations:** API integrations, custom functionality, workflow automation, and AI-powered web solutions.
+- Custom Shopify storefronts
+- Shopify theme customization
+- Product pages and eCommerce functionality
+- Store optimization and responsive design
+
+**💻 Custom-Coded Website Development**
+
+- React and Next.js applications
+- Modern business and portfolio websites
+- Custom dashboards and web applications
+- PHP and JavaScript-based solutions
+- API integrations and backend functionality
+
+**🤖 AI & Business Automation**
+
+- AI-powered website integrations
+- Custom automation workflows
+- API and third-party integrations
+- Business process automation
 
 ---
 
-### 📰 Latest Development Insights
+### 🎓 Software Engineering & Technical Interests
 
-I enjoy exploring web technologies, solving development challenges, and sharing useful knowledge about website development.
+I enjoy applying software engineering concepts to real-world development projects.
 
-Some of the topics I work with and explore:
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Database Management Systems
+- Software Design & Architecture
+- System Design & Scalability
+- RESTful API Development
+- Software Testing & Debugging
+- Version Control & Collaboration
+- Responsive UI/UX Development
+- Cloud Deployment & DevOps
 
-- Building Professional Business Websites with WordPress
-- Wix vs WordPress: Choosing the Right Platform for Your Business
-- Shopify Store Development: Creating Better eCommerce Experiences
-- Why Custom-Coded Websites Matter for Growing Businesses
+---
+
+### 📰 Development Topics I Explore
+
 - Modern Web Development with React and Next.js
-- Automating Business Workflows with APIs and AI
+- Building Scalable Business Applications
+- WordPress Custom Plugin Development
+- Shopify & Wix Website Customization
+- API Integration and Backend Development
+- AI-Powered Workflow Automation
+- Website Performance and Optimization
+- Software Engineering Best Practices
 
 ---
 
-### 📊 My GitHub Statistics
+### 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TheProMakers&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fpromakerss&query=%24.public_repos&label=Public%20Repositories&logo=github&style=for-the-badge&color=181717](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fpromakerss\&query=%24.public_repos\&label=Public%20Repositories\&logo=github\&style=for-the-badge\&color=181717)" />
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=promakerss&label=Profile%20Views&color=0088cc&style=for-the-badge](https://komarev.com/ghpvc/?username=promakerss\&label=Profile%20Views\&color=0088cc\&style=for-the-badge)" />
+\</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TheProMakers&layout=compact&theme=transparent&hide_border=true)
+\<table>
+\<tr>
+\<td width="33%" align="center">
+\<img src="[https://github-readme-stats.vercel.app/api?username=promakerss&show_icons=true&hide_border=true&include_all_commits=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=promakerss\&show_icons=true\&hide_border=true\&include_all_commits=true\&theme=transparent\&rank_icon=github)" width="100%" />
+\</td>
+\<td width="33%" align="center">
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=promakerss&layout=compact&langs_count=12&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=promakerss\&layout=compact\&langs_count=12\&hide_border=true\&theme=transparent)" width="100%" />
+\</td>
+\<td width="33%" align="center">
+\<img src="[https://streak-stats.demolab.com?user=promakerss&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=promakerss\&hide_border=true\&theme=transparent)" width="100%" />
+\</td>
+\</tr>
+\</table>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=TheProMakers&theme=transparent&hide_border=true)
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=promakerss&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=promakerss\&theme=github-compact\&hide_border=true\&area=true)" width="100%" />
+\</p>
 
 ---
 
-### 🤝 Let's Work Together!
+### 📌 Featured Projects
 
-Have a website idea, need a professional redesign, or looking for a reliable developer to bring your project to life? I'd love to hear about it.
+Explore my repositories to discover web development projects, custom solutions, automation tools, and experiments with modern technologies.
 
-**Hire me on Fiverr:** [prodevelopersss](https://www.fiverr.com/prodevelopersss)
 
-**Connect on LinkedIn:** [Zaryab Khan](https://www.linkedin.com/in/zaryab-khan-wordpress-expert/)
-
-**Explore My GitHub:** [TheProMakers](https://github.com/TheProMakers)
 
 ---
 
-⭐ *Building meaningful digital experiences, one project at a time.*
+### 🤝 Let's Connect & Work Together!
+
+Have a project in mind? Need a professional website, eCommerce store, custom web application, or automation solution? Let's build something great together!
+
+\<p align="center">   \<a href="[https://www.fiverr.com/prodevelopersss](https://www.fiverr.com/prodevelopersss)">     \<img src="[https://img.shields.io/badge/Hire_Me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white](https://img.shields.io/badge/Hire_Me_on_Fiverr-1DBF73?style=for-the-badge\&logo=fiverr\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/zaryab-khan-wordpress-expert/](https://www.linkedin.com/in/zaryab-khan-wordpress-expert/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/promakerss](https://github.com/promakerss)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   ⭐ \<b>Building digital experiences, solving problems, and turning ideas into reality.\</b> \</p>
