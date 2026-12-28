@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://www.fiverr.com/prodevelopersss"><img src="https://img.shields.io/badge/Hire_Me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire_Me_on_Fiverr" /></a>
   <a href="https://www.linkedin.com/in/zaryab-khan-wordpress-expert/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect_on_LinkedIn" /></a>
+  <a href="https://coral-giraffe-851047.hostingersite.com/index.html"><img src="https://img.shields.io/badge/View_My_Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View My Portfolio" /></a>
 </p>
 
 ## 👨‍💻 About Me
