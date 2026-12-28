@@ -56,15 +56,32 @@
 
 <p align="center"><b>Planning → Design → Development → Testing → Deployment</b></p>
 
-## 📊 GitHub Analytics
+## 🚀 Project Showcase
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=promakerss&theme=github" width="100%" alt="Profile details" />
+  <img src="https://img.shields.io/badge/Total_Repositories-20-0088CC?style=for-the-badge&logo=github" alt="20 repositories" />
+  <img src="https://img.shields.io/badge/Focus-Web_%26_Automation-6C63FF?style=for-the-badge" alt="Web and automation" />
 </p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=promakerss&theme=github" width="49%" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=promakerss&theme=default" width="49%" alt="GitHub streak" />
-</p>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><h3>🤖 Automation Tools</h3>WhatsApp and social media automation that saves businesses time on repetitive daily tasks.</td>
+<td width="50%" valign="top"><h3>🔌 WordPress Plugins</h3>Custom PHP plugins that add the features a website needs, built around real workflows.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>💻 Web Applications</h3>Apps and backends using JavaScript, TypeScript and Python, such as budgeting tools.</td>
+<td width="50%" valign="top"><h3>🌐 Websites</h3>Portfolio, agency and business websites with responsive, modern designs.</td>
+</tr>
+</table>
+
+```mermaid
+flowchart LR
+    A([💡 Your Idea]) --> B[🤖 Automation]
+    A --> C[🔌 WordPress]
+    A --> D[💻 Web App]
+    A --> E[🌐 Website]
+    B & C & D & E --> F([🚀 Launch])
+```
 
 ---
 
