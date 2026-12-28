@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-I build websites, web applications, online stores and automation tools for businesses and startups worldwide, with a focus on clean code, responsive design and performance.
+<p align="justify">I'm <b>Zaryab Khan</b>, a Software Engineering graduate. My university studies gave me a strong foundation in object-oriented programming, data structures, algorithms, database design, software architecture and testing, along with a structured approach to problem-solving. Professionally, I'm a Top-Rated Freelancer and Full-Stack Developer serving clients worldwide. I specialize in WordPress, Wix, Shopify and custom web applications built with React, Next.js, PHP and JavaScript. I also work with APIs, AI integrations and business automation. My goal is to turn business requirements into fast, responsive and user-friendly digital products, while continuing to learn new technologies with every project.</p>
 
 ## 💻 Tech Stack
 
@@ -67,4 +67,4 @@ I build websites, web applications, online stores and automation tools for busin
 
 ---
 
-<p align="center"><b>💡 Have a project in mind? Let's work together!</b></p>
+<p align="center"><a href="https://www.fiverr.com/prodevelopersss"><b>💡 Have a project in mind? Let's work together!</b></a></p>
