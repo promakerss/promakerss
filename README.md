@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hey, I'm Zaryab Khan!</h1>
-<h3 align="center">🚀 Top-Rated Freelancer | Full-Stack Developer | Software Engineering Graduate</h3>
+<h3 align="center">🚀 Top-Rated Freelancer | Full-Stack Developer | Software Engineering Undergraduate</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0088CC&center=true&vCenter=true&width=650&lines=Building+Modern+Websites+%26+Applications;WordPress+%7C+Wix+%7C+Shopify+Development;React+%7C+Next.js+%7C+Custom+Development;AI+Automation+%26+API+Integrations" alt="What I do" />
@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-<p align="justify">I'm <b>Zaryab Khan</b>, a Software Engineering graduate. My university studies gave me a strong foundation in object-oriented programming, data structures, algorithms, database design, software architecture and testing, along with a structured approach to problem-solving. Professionally, I'm a Top-Rated Freelancer and Full-Stack Developer serving clients worldwide. I specialize in WordPress, Wix, Shopify and custom web applications built with React, Next.js, PHP and JavaScript. I also work with APIs, AI integrations and business automation. My goal is to turn business requirements into fast, responsive and user-friendly digital products, while continuing to learn new technologies with every project.</p>
+<p align="justify">I'm <b>Zaryab Khan</b>, a Software Engineering undergraduate. My university studies are giving me a strong foundation in object-oriented programming, data structures, algorithms, database design, software architecture and testing, along with a structured approach to problem-solving. Professionally, I'm a Top-Rated Freelancer and Full-Stack Developer serving clients worldwide. I specialize in WordPress, Wix, Shopify and custom web applications built with React, Next.js, PHP and JavaScript. I also work with APIs, AI integrations and business automation. My goal is to turn business requirements into fast, responsive and user-friendly digital products, while continuing to learn new technologies with every project.</p>
 
 ## 💻 Tech Stack
 
